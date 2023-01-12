@@ -18,7 +18,7 @@ Another property of determinant is that it tells us about the
 - while a negative determinant means the orientation is flipped. 
 
 This is useful in 
-- applications such as computer graphics, where preserving or flipping orientation is important. 
+- applications such as computer graphics, where preserving or flipping orientation is important. `flip.c`
 - Additionally, the determinant can also be used to solve systems of linear equations, which is important in many fields 
   - such as physics, 
   - engineering, 
